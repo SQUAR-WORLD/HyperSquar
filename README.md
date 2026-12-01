@@ -1,1 +1,1 @@
-# HyperSquar
+Mobile application for HYPER SQUAR Customers
